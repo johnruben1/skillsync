@@ -5,12 +5,13 @@ SkillSync AI is a data-driven solution designed to eliminate redundant corporate
 ## 🚀 Overview
 Standard onboarding often forces lateral hires to sit through training for tools they have already mastered. SkillSync AI uses a keyword-matching engine to identify what a user already knows, generating a personalized "Learning Pathway" that skips proficient modules.
 
-## 🛠️ Technical Logic
-The platform cross-references two primary data sources:
-1. **Requirement Database:** Built from `job_title_des.csv`.
-2. **User Input:** Extracted text from uploaded Resumes (PDF, CSV, or TXT).
+## 📊 Data Sources
+The engine is grounded in industry-standard datasets to ensure accurate skill mapping:
+* **Job Descriptions:** Sourced from the [Jobs and Job Description Dataset](https://www.kaggle.com/datasets/kshitizregmi/jobs-and-job-description) (Kshitiz Regmi, Kaggle).
+* **Resume Samples:** Patterns modeled after the [Resume Dataset](https://www.kaggle.com/datasets/snehaanbhawal/resume-dataset) (Snehan Bhawal, Kaggle).
 
-The engine tokenizes job descriptions, filters for core technical keywords, and performs a case-insensitive pattern match against resume content to determine "Verified" vs. "Gap" status.
+## 🛠️ Technical Logic
+The platform cross-references the requirement database (`job_title_des.csv`) against user-provided resumes. The engine tokenizes job descriptions, filters for core technical keywords, and performs a case-insensitive pattern match to determine "Verified" vs. "Gap" status.
 
 ## 📦 Tech Stack
 * **Framework:** Streamlit (Python)
